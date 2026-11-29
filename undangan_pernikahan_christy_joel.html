@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Christy &amp; Joel — Undangan Pernikahan</title>
+  <meta name="description" content="Undangan Pernikahan Christy Stevani Finly Siletty & Joel Jason Matthew — 28 Februari 2027 di Gedung Plaza Presisi Manise, Ambon.">
+  <meta name="theme-color" content="#641b32">
+
+  <!-- Google Fonts: Cormorant Garamond, DM Sans, Great Vibes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            wine: '#641b32',
+            wine2: '#8d4058',
+            rose: '#d9b8c3',
+            paper: '#fffaf6',
+            ink: '#3e1a27',
+            muted: '#795c65',
+            gold: '#b68b5e',
+            panel: '#fffdfb',
+            tint: '#f4e9ed',
+            backdrop: '#eadde1'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"DM Sans"', 'system-ui', 'sans-serif'],
+            script: ['"Great Vibes"', 'cursive']
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="m-0 bg-backdrop text-ink font-sans antialiased overflow-x-hidden selection:bg-wine selection:text-white">
+
+  <!-- 1. COVER OVERLAY LAYAR PENUH -->
+  <div
+    id="cover"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Sampul Undangan Pernikahan"
+    class="fixed inset-0 z-40 bg-wine grid place-items-center p-4 sm:p-6 transition-all duration-700 ease-out"
+  >
+    <div
+      class="w-full max-w-[450px] min-h-[min(760px,92svh)] rounded-md border border-rose/55 outline outline-1 outline-rose/30 -outline-offset-[12px] px-6 py-10 flex flex-col items-center justify-center text-paper text-center shadow-2xl"
+      style="background-image: radial-gradient(ellipse at 50% 0%, rgba(141, 64, 88, 0.45), transparent 60%);"
+    >
+      <p class="text-[10px] tracking-[0.28em] uppercase text-rose/95 font-medium">
+        The Wedding Invitation
+      </p>
+
+      <h1 class="font-script text-[56px] sm:text-[74px] leading-[1.08] my-4 font-normal text-paper">
+        Christy <span class="font-serif italic text-2xl sm:text-3xl text-rose align-middle">&amp;</span> Joel
+      </h1>
+
+      <div class="w-16 h-px bg-gold my-4 mx-auto"></div>
+
+      <!-- Kotak Nama Tamu Undangan -->
+      <div class="my-4 px-5 py-3.5 rounded border border-rose/35 bg-[#4b1224]/60 w-full max-w-[310px]">
+        <span class="block text-[10px] tracking-[0.14em] uppercase text-rose mb-1.5">
+          Kepada Yth. Bapak/Ibu/Saudara/i
+        </span>
+        <div id="guest-name" class="font-serif font-semibold text-[22px] sm:text-2xl text-white tracking-wide break-words">
+          Rony Batkormbawa
+        </div>
+      </div>
+
+      <p class="text-xs leading-[1.85] text-[#f0dfe5] max-w-[330px] my-2">
+        Dengan penuh sukacita, kami mengundang Anda untuk hadir dan memberikan doa restu pada hari bahagia kami.
+      </p>
+
+      <p class="text-xs tracking-wide text-[#f0dfe5] mt-2 mb-5">
+        <strong class="font-semibold text-white">FEBRUARI</strong> &middot; Gedung Plaza Presisi Manise - Ambon
+      </p>
+
+      <button
+        id="open-btn"
+        type="button"
+        class="inline-flex items-center justify-center min-h-[46px] px-7 py-3.5 rounded border border-[#e6cbd4] bg-transparent text-white text-[11px] font-medium tracking-[0.14em] uppercase cursor-pointer transition-colors duration-200 hover:bg-white/15 active:bg-white/20 focus:outline-none focus:ring-2 focus:ring-gold"
+      >
+        BUKA UNDANGAN
+      </button>
+    </div>
+  </div>
+
+  <!-- KONTEN UTAMA UNDANGAN -->
+  <main class="max-w-[520px] mx-auto bg-paper overflow-hidden shadow-[0_0_45px_rgba(53,16,28,0.14)]">
+
+    <!-- 2. BAGIAN HERO -->
+    <section id="top" class="min-h-[100svh] p-5 sm:p-7 bg-wine text-paper flex items-center justify-center relative">
+      <div class="w-full min-h-[calc(100svh-40px)] sm:min-h-[calc(100svh-56px)] rounded border border-rose/35 px-5 py-12 flex flex-col items-center justify-center text-center relative">
+        <!-- Ornamen Lingkaran Sudut -->
+        <span aria-hidden="true" class="pointer-events-none absolute top-4 left-4 w-14 h-14 sm:w-16 sm:h-16 rounded-full border border-rose/35"></span>
+        <span aria-hidden="true" class="pointer-events-none absolute bottom-4 right-4 w-14 h-14 sm:w-16 sm:h-16 rounded-full border border-rose/35"></span>
+
+        <!-- Monogram Lingkaran -->
+        <div class="w-[68px] h-[68px] rounded-full border border-gold grid place-items-center font-serif italic text-[22px] text-rose mb-6">
+          C &amp; J
+        </div>
+
+        <p class="text-[10px] tracking-[0.28em] uppercase text-rose/95 font-medium">
+          The Wedding Celebration
+        </p>
+
+        <div class="font-script text-[64px] sm:text-[86px] leading-[0.98] my-5 font-normal">
+          Christy
+          <span class="block font-serif italic text-2xl text-rose my-2">
+            &amp;
+          </span>
+          Joel
+        </div>
+
+        <div class="w-16 h-px bg-gold my-5 mx-auto"></div>
+
+        <p class="text-xs leading-[1.9] text-[#f2e2e7] max-w-[320px]">
+          Dengan penuh cinta dan sukacita,<br>
+          kami mengundang Anda untuk merayakan<br>
+          awal perjalanan baru kami.
+        </p>
+
+        <div class="font-serif font-medium text-[28px] tracking-[0.16em] mt-5 mb-1">
+          FEBRUARI
+        </div>
+        <div class="text-[11px] tracking-[0.26em] uppercase text-rose">
+          28 Februari 2027
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. BAGIAN KUTIPAN / DOA -->
+    <section aria-label="Doa Pernikahan" class="bg-tint px-7 py-14 text-center border-y border-[#e5cfd6]">
+      <div aria-hidden="true" class="text-gold text-2xl mb-3">✦</div>
+      <blockquote class="mx-auto mb-3.5 max-w-[390px] font-serif italic text-[21px] leading-[1.55] text-ink">
+        “Semoga kasih, kesetiaan, dan penyertaan Tuhan senantiasa mengiringi setiap langkah kami dalam membangun rumah tangga yang penuh damai.”
+      </blockquote>
+      <cite class="not-italic text-[11px] tracking-[0.2em] uppercase text-wine2 font-medium">
+        CHRISTY &amp; JOEL
+      </cite>
+    </section>
+
+    <!-- 4. BAGIAN MEMPELAI -->
+    <section id="mempelai" class="bg-paper px-6 py-[72px] text-center relative">
+      <p class="text-[10px] tracking-[0.25em] uppercase text-wine2 font-medium">
+        MEMPELAI
+      </p>
+      <h2 class="font-serif font-medium text-[38px] sm:text-[42px] leading-[1.08] mt-2.5 mb-3 text-ink">
+        Dua Hati,<br>Satu Perjalanan
+      </h2>
+      <div aria-hidden="true" class="text-gold text-2xl my-3">❦</div>
+      <p class="text-[13px] leading-[1.85] text-muted mx-auto max-w-[400px]">
+        Dengan memohon rahmat dan berkat Tuhan Yang Maha Esa, perkenankan kami mengabarkan hari bahagia pernikahan kami:
+      </p>
+
+      <div class="grid grid-cols-1 gap-4 mt-8">
+        <!-- Kartu Mempelai Wanita -->
+        <article class="p-7 rounded border border-[#e4cfd6] outline outline-1 outline-[#f0e3e7] -outline-offset-[7px] bg-panel">
+          <div class="w-16 h-16 mx-auto mb-3 rounded-full border border-gold grid place-items-center font-serif italic text-[34px] text-wine">
+            C
+          </div>
+          <h3 class="font-serif font-semibold text-[30px] sm:text-[32px] leading-tight mt-1.5 mb-1 text-wine">
+            Christy Stevani Finly Siletty
+          </h3>
+          <div class="text-[10px] tracking-[0.22em] uppercase text-gold font-medium mb-3">
+            THE BRIDE
+          </div>
+          <p class="text-xs leading-[1.8] text-muted m-0">
+            Putri dari<br>
+            <strong class="text-ink font-semibold"><span class="font-serif font-semibold text-wine mr-0.5">✝&#xFE0E;</span> Bapak Jusuf Siletty S.H M.H</strong><br>
+            &amp; <strong class="text-ink font-semibold">Ibu Petrosina Singerin - Siletty</strong>
+          </p>
+        </article>
+
+        <!-- Kartu Mempelai Pria -->
+        <article class="p-7 rounded border border-[#e4cfd6] outline outline-1 outline-[#f0e3e7] -outline-offset-[7px] bg-panel">
+          <div class="w-16 h-16 mx-auto mb-3 rounded-full border border-gold grid place-items-center font-serif italic text-[34px] text-wine">
+            J
+          </div>
+          <h3 class="font-serif font-semibold text-[30px] sm:text-[32px] leading-tight mt-1.5 mb-1 text-wine">
+            Joel Jason Matthew
+          </h3>
+          <div class="text-[10px] tracking-[0.22em] uppercase text-gold font-medium mb-3">
+            THE GROOM
+          </div>
+          <p class="text-xs leading-[1.8] text-muted m-0">
+            Putra dari<br>
+            <strong class="text-ink font-semibold">Bapak Karel Latuperissa</strong><br>
+            &amp; <strong class="text-ink font-semibold">Ibu Olatje Johannes</strong>
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. BAGIAN RANGKAIAN ACARA -->
+    <section id="detail" class="bg-tint px-6 py-[72px] text-center relative">
+      <p class="text-[10px] tracking-[0.25em] uppercase text-wine2 font-medium">
+        SAVE THE DATE
+      </p>
+      <h2 class="font-serif font-medium text-[38px] sm:text-[42px] leading-[1.08] mt-2.5 mb-3 text-ink">
+        Rangkaian<br>Acara
+      </h2>
+      <div aria-hidden="true" class="text-gold text-2xl my-3">✦</div>
+
+      <div class="rounded border border-[#d7b7c2] outline outline-1 outline-[#ead8de] -outline-offset-[8px] px-5 py-9 my-6 bg-[#fffaf8]">
+        <p class="text-[10px] tracking-[0.25em] uppercase text-wine2 font-medium">
+          WEDDING DAY
+        </p>
+        <h3 class="font-serif font-semibold text-[28px] mt-2 mb-1 text-ink">
+          Bulan Februari
+        </h3>
+        <p class="text-[13px] leading-[1.85] text-muted">
+          28 Februari 2027
+        </p>
+
+        <!-- Dua Blok Acara -->
+        <div class="grid grid-cols-1 gap-5 border-y border-[#ead8de] py-6 my-5">
+          <div>
+            <p class="text-[10px] tracking-[0.25em] uppercase text-wine2 font-medium">
+              ACARA PERTAMA
+            </p>
+            <h4 class="font-serif font-semibold text-2xl mt-1.5 mb-1 text-wine">
+              Pemberkatan Nikah
+            </h4>
+            <p class="text-xs text-muted">
+              Waktu menyusul
+            </p>
+          </div>
+
+          <div>
+            <p class="text-[10px] tracking-[0.25em] uppercase text-wine2 font-medium">
+              ACARA KEDUA
+            </p>
+            <h4 class="font-serif font-semibold text-2xl mt-1.5 mb-1 text-wine">
+              Resepsi Pernikahan
+            </h4>
+            <p class="text-xs text-muted">
+              Waktu menyusul
+            </p>
+          </div>
+        </div>
+
+        <!-- Lokasi Acara -->
+        <p class="text-[10px] tracking-[0.25em] uppercase text-wine2 font-medium">
+          LOKASI ACARA
+        </p>
+        <p class="font-serif font-semibold text-[28px] sm:text-[30px] leading-[1.15] mt-2 mb-1.5 text-ink">
+          Gedung Plaza Presisi Manise<br>Ambon
+        </p>
+        <p class="text-[13px] leading-[1.85] text-muted">
+          Kota Ambon, Maluku, Indonesia
+        </p>
+
+        <!-- Tombol Aksi -->
+        <div class="flex flex-wrap gap-3 justify-center mt-6">
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=Gedung+Plaza+Presisi+Manise+Ambon"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center min-h-[46px] px-5 py-3.5 rounded border border-wine bg-wine text-white no-underline text-[11px] font-medium tracking-[0.1em] uppercase transition-colors duration-200 hover:bg-[#4d1326] hover:border-[#4d1326]"
+          >
+            BUKA GOOGLE MAPS ↗
+          </a>
+          <button
+            id="save-cal"
+            type="button"
+            class="inline-flex items-center justify-center min-h-[46px] px-5 py-3.5 rounded border border-wine bg-transparent text-wine text-[11px] font-medium tracking-[0.1em] uppercase cursor-pointer transition-colors duration-200 hover:bg-wine hover:text-white"
+          >
+            SIMPAN PENGINGAT
+          </button>
+        </div>
+
+        <!-- Status Notifikasi Kalender (pengganti alert) -->
+        <p id="cal-status" role="status" aria-live="polite" class="hidden mt-3 text-xs text-wine font-medium"></p>
+      </div>
+
+      <p class="text-[13px] leading-[1.85] text-muted mx-auto max-w-[400px]">
+        Informasi jadwal lengkap akan diperbarui segera setelah tanggal resmi ditetapkan.
+      </p>
+    </section>
+
+    <!-- 6. BAGIAN PENUTUP -->
+    <footer class="bg-wine text-paper px-6 py-16 text-center">
+      <p class="text-[10px] tracking-[0.28em] uppercase text-rose font-medium">
+        TERIMA KASIH
+      </p>
+      <div class="font-script text-[58px] sm:text-[62px] leading-tight my-5 font-normal">
+        Christy &amp; Joel
+      </div>
+      <div class="w-16 h-px bg-gold my-5 mx-auto"></div>
+      <p class="text-xs leading-[1.85] text-[#f0dfe5] max-w-[340px] mx-auto">
+        Merupakan suatu kehormatan dan kebahagiaan bagi kami<br>
+        apabila Bapak/Ibu/Saudara/i berkenan hadir<br>
+        dan memberikan doa restu.
+      </p>
+      <div class="mt-7 pt-5 border-t border-rose/25 text-[11px] leading-[1.8] text-rose">
+        Kami yang berbahagia:<br>
+        <strong class="font-semibold text-paper">Keluarga Besar Christy &amp; Keluarga Besar Joel</strong>
+      </div>
+      <p class="text-[10px] tracking-[0.24em] uppercase text-rose/90 mt-7">
+        FEBRUARI &middot; Gedung Plaza Presisi Manise - AMBON
+      </p>
+    </footer>
+
+  </main>
+
+  <script>
+    (function () {
+      // 1. Personalisasi Nama Tamu via Parameter URL (?to= atau ?kepada=)
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const guestParam = params.get('to') || params.get('kepada');
+        if (guestParam && guestParam.trim()) {
+          const guestEl = document.getElementById('guest-name');
+          if (guestEl) {
+            guestEl.textContent = guestParam.trim();
+          }
+        }
+      } catch (err) {
+        // Abaikan jika URLSearchParams tidak tersedia
+      }
+
+      // 2. Animasi Tutup Cover Overlay saat tombol 'BUKA UNDANGAN' ditekan
+      const coverEl = document.getElementById('cover');
+      const openBtn = document.getElementById('open-btn');
+      if (coverEl && openBtn) {
+        openBtn.addEventListener('click', function () {
+          coverEl.classList.add('opacity-0', '-translate-y-3', 'pointer-events-none');
+          setTimeout(function () {
+            coverEl.remove();
+          }, 700);
+        });
+      }
+
+      // 3. Unduh Pengingat Kalender (.ics) untuk 28 Februari 2027
+      const saveCalBtn = document.getElementById('save-cal');
+      const calStatus = document.getElementById('cal-status');
+      if (saveCalBtn) {
+        saveCalBtn.addEventListener('click', function () {
+          try {
+            const icsContent = [
+              'BEGIN:VCALENDAR',
+              'VERSION:2.0',
+              'PRODID:-//Undangan Pernikahan Christy & Joel//ID',
+              'BEGIN:VEVENT',
+              'SUMMARY:Pernikahan Christy & Joel',
+              'LOCATION:Gedung Plaza Presisi Manise, Kota Ambon, Maluku, Indonesia',
+              'DESCRIPTION:Undangan Pernikahan Christy Stevani Finly Siletty & Joel Jason Matthew di Gedung Plaza Presisi Manise - Ambon (28 Februari 2027).',
+              'DTSTART;VALUE=DATE:20270228',
+              'DTEND;VALUE=DATE:20270301',
+              'END:VEVENT',
+              'END:VCALENDAR'
+            ].join('\r\n');
+
+            const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = 'Pernikahan-Christy-Joel.ics';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            setTimeout(function () {
+              URL.revokeObjectURL(url);
+            }, 1000);
+
+            if (calStatus) {
+              calStatus.textContent = 'File pengingat kalender (28 Februari 2027) berhasil diunduh.';
+              calStatus.classList.remove('hidden');
+            }
+          } catch (err) {
+            if (calStatus) {
+              calStatus.textContent = 'Silakan catat tanggal acara: 28 Februari 2027.';
+              calStatus.classList.remove('hidden');
+            }
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
